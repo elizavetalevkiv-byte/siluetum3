@@ -1,0 +1,218 @@
+@keyframes fan1 {
+    0% {
+        transform: rotate(0deg) translateX(0);
+    }
+    50% {
+        transform: rotate(5deg) translateX(-5%);
+    }
+    100% {
+        transform: rotate(0deg) translateX(0);
+    }
+}
+@keyframes fan2 {
+    0% {
+        transform: rotate(0deg) translateX(0);
+    }
+    50% {
+        transform: rotate(12deg) translateY(-3%);
+    }
+    100% {
+        transform: rotate(0deg) translateX(0);
+    }
+}
+@keyframes fan3 {
+    0% {
+        transform: rotate(0deg) translateX(0);
+    }
+    50% {
+        transform: rotate(-5deg) translateX(4%);
+    }
+    100% {
+        transform: rotate(0deg) translateX(0);
+    }
+}
+@keyframes fan4 {
+    0% {
+        transform: rotate(0deg) translateX(0);
+    }
+    50% {
+        transform: rotate(-11deg) translateY(-5%);
+    }
+    100% {
+        transform: rotate(0deg) translateX(0);
+    }
+}
+.fan-1{
+    animation: fan1 2.5s ease-in-out infinite;
+}
+.fan-2{
+    animation: fan2 2.5s ease-in-out infinite;
+    animation-delay: 0.3s;
+}
+.fan-3{
+    animation: fan3 2.5s ease-in-out infinite;
+    animation-delay: 0.4s;
+}
+.fan-4{
+    animation: fan4 2.5s  ease-in-out infinite;
+    animation-delay: 0.1s;
+}
+
+@keyframes glass1 {
+    0% {
+        transform: rotate(0deg);
+    }
+    20%, 80% {
+        transform: rotate(100deg);
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes glass2 {
+    0% {
+        transform: rotate(0deg);
+    }
+    20%, 80% {
+        transform: rotate(-100deg);
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes waterfall {
+    0%, 15% {
+        opacity: 0;
+    }
+    25%, 75% {
+        opacity: 1;
+    }
+    85%, 100% {
+        opacity: 0;
+    }
+}
+
+.glass-1, .glass-2, .waterfall-1, .waterfall-2 {
+    animation: none;
+}
+
+.glass-1.animate {
+    animation: glass1 3.5s ease-in-out;
+}
+
+.glass-2.animate {
+    animation: glass2 3s ease-in-out;
+    animation-delay: 3s;
+}
+
+.waterfall-1.animate {
+    animation: waterfall 2s ease-in-out;
+    animation-delay: 0.5s;
+}
+
+.waterfall-2.animate {
+    animation: waterfall 2s ease-in-out;
+    animation-delay: 3.5s;
+}
+
+
+@keyframes start {
+    0% {
+        opacity: 0.3;
+        transform: translateY(-45%);
+    }
+    25% {
+        opacity: 0.75;
+        transform: translateY(-20%);
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+    75% {
+        opacity: 0.75;
+        transform: translateY(20%);
+    }
+    100% {
+        opacity: 0.3;
+        transform: translateY(40%);
+    }
+}
+
+.masquerade.animating {
+    animation: start 0.4s linear;
+}
+
+.masquerade.active {
+    opacity: 1;
+}
+.masquerade {
+    transition: opacity 0.5s ease;
+}
+@keyframes stop {
+    0% {
+        opacity: 0.2;
+        transform: translateY(-40%) scale(0.95);
+    }
+    15% {
+        opacity: 0.2;
+        transform: translateY(-20%) scale(0.95);
+    }
+    30% {
+        opacity: 0.6;
+        transform: translateY(-10%) scale(0.98);
+    }
+    60% {
+        opacity: 1;
+        transform: translateY(20%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+}
+
+.masquerade.dropped {
+    animation: stop 0.4s ease-out;
+}
+
+@keyframes marque {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }  
+}
+.marquee {
+    animation: marque 10s linear infinite;
+}
+
+@keyframes salute {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sphere {
+    animation: rotate 5s linear infinite;
+    animation-play-state: paused;
+}
+
+.sphere.rotating {
+    animation-play-state: running;
+}

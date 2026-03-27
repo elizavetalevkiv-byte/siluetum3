@@ -1,0 +1,11 @@
+@font-face {
+    src: url("../fonts/Helvetica/helvetica_light.otf") format("opentype"); 
+    font-family: "HelveticaLight";
+}  
+@font-face {
+    src: url("../fonts/Helvetica/helvetica_regular.otf") format("opentype"); 
+    font-family: "HelveticaRegular";
+}  
+
+
+
